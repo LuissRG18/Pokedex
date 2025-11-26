@@ -1,30 +1,34 @@
 /* Theme variables */
 #root {
-  --bg-primary: #3a3a3a;
-  --bg-secondary: #2a2a2a;
-  --text-primary: #ffffff;
-  --text-secondary: #e0e0e0;
-  --text-muted: #888888;
-  --card-bg: #ffffff;
-  --card-text: #333333;
-  --form-bg: rgba(255, 255, 255, 0.95);
-  --form-border: #667eea;
-  --form-focus: #764ba2;
-  --shadow-light: rgba(0, 0, 0, 0.15);
-  --shadow-medium: rgba(0, 0, 0, 0.25);
+  --bg-primary: #444444;
+  --bg-secondary: #555555;
+  --text-primary: #FAF3E1;
+  --text-secondary: #F5E7C6;
+  --text-muted: #b8a888;
+  --card-bg: #555555;
+  --card-text: #FAF3E1;
+  --form-bg: rgba(85, 85, 85, 0.95);
+  --form-border: #FF6D1F;
+  --form-focus: #ff8c4d;
+  --shadow-light: rgba(0, 0, 0, 0.3);
+  --shadow-medium: rgba(0, 0, 0, 0.4);
+  --btn-primary-bg: #FF6D1F;
+  --btn-primary-hover: #ff8c4d;
+  --btn-outline-border: #FF6D1F;
+  --btn-outline-hover: #ff8c4d;
 }
 
 #root[data-theme='light'] {
-  --bg-primary: #f5f5f5;
-  --bg-secondary: #ffffff;
-  --text-primary: #333333;
-  --text-secondary: #555555;
-  --text-muted: #888888;
-  --card-bg: #ffffff;
-  --card-text: #333333;
-  --form-bg: rgba(255, 255, 255, 0.98);
-  --form-border: #667eea;
-  --form-focus: #764ba2;
+  --bg-primary: #F5E7C6;
+  --bg-secondary: #FAF3E1;
+  --text-primary: #222222;
+  --text-secondary: #444444;
+  --text-muted: #666666;
+  --card-bg: #FAF3E1;
+  --card-text: #222222;
+  --form-bg: rgba(250, 243, 225, 0.98);
+  --form-border: #FF6D1F;
+  --form-focus: #ff8c4d;
   --shadow-light: rgba(0, 0, 0, 0.08);
   --shadow-medium: rgba(0, 0, 0, 0.15);
 }
@@ -38,8 +42,6 @@
   background: var(--bg-primary);
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
   transition: background-color 0.3s ease;
 }
 
@@ -50,6 +52,11 @@ body {
   padding: 0;
   color: var(--text-primary);
   transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
 }
 
 h1, h2 {
@@ -175,17 +182,18 @@ h2 {
 }
 
 .pokemon-form .btn-primary {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: var(--btn-primary-bg);
   border: none;
   border-radius: 8px;
   font-weight: 600;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
-  color: white;
+  color: var(--text-primary);
 }
 
 .pokemon-form .btn-primary:hover {
+  background: var(--btn-primary-hover);
   transform: scale(1.05);
-  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+  box-shadow: 0 6px 20px rgba(232, 209, 197, 0.3);
 }
 
 /* Pokémon card styles */
@@ -276,15 +284,15 @@ h2 {
 }
 
 .pokemon-card .btn-outline-primary {
-  border: 2px solid #667eea;
-  color: #667eea;
+  border: 2px solid var(--btn-outline-border);
+  color: var(--text-secondary);
   background: transparent;
 }
 
 .pokemon-card .btn-outline-primary:hover {
-  background: #667eea;
-  border-color: #667eea;
-  color: white;
+  background: var(--btn-outline-hover);
+  border-color: var(--btn-outline-hover);
+  color: var(--text-primary);
   transform: scale(1.08);
 }
 
@@ -468,7 +476,7 @@ h2 {
   animation: slideIn 0.4s ease-out;
 }
 
-/* Grid layout for row-cols */
+
 .row-cols-1 > .col {
   flex: 0 0 100%;
 }
