@@ -15,10 +15,10 @@ export default function Navbar({ isDarkMode, onToggleTheme }: NavbarProps) {
       
       <div className="navbar-nav ms-auto d-flex flex-row gap-3 align-items-center">
         <a className="nav-link" href="/">
-          Inicio
+          🏠 Inicio
         </a>
         <a className="nav-link" href="/pokemons">
-          Pokémons
+          ⚡ Pokémons
         </a>
         
         {/* Botón para cambiar el tema */}
